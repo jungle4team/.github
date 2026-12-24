@@ -1,0 +1,26 @@
+name: "기능 추가·개선"
+description: "새 기능을 만들거나 기존 동작을 바꿀 때"
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: "어떤 기능이 필요한가요?"
+      description: "누가 어떤 상황에서 쓰는지, 어떻게 동작하면 좋을지 적어 주세요."
+      placeholder: "예) 관심 종목이 많아져서, 이름으로 목록을 좁혀 보고 싶어요."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "완료 기준"
+      description: "동작을 확인할 수 있는 예시를 적어 주세요."
+      placeholder: |
+        - [ ] 이름 일부로 검색하면 일치하는 종목만 보여요.
+        - [ ] 검색어를 지우면 전체 목록이 다시 보여요.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: "관련 자료"
+      description: "기능명세, 디자인, 함께 진행할 다른 레포의 이슈가 있다면 링크를 남겨 주세요."

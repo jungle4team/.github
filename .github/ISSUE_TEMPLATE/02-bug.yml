@@ -1,0 +1,33 @@
+name: "버그 신고"
+description: "예상과 다르게 동작하거나 오류가 발생했을 때"
+body:
+  - type: markdown
+    attributes:
+      value: "로그나 캡처에서 앱키, 토큰, 계좌번호 등 민감한 정보는 가려 주세요. 실제 주문을 다시 넣어 볼 필요는 없어요."
+  - type: textarea
+    id: actual
+    attributes:
+      label: "어떤 문제가 생겼나요?"
+      placeholder: "예) 탭을 바꾸면 같은 알림이 두 번 와요."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "문제가 생기기까지 어떤 작업을 했나요?"
+      description: "재현이 어렵다면 기억나는 상황이나 발생 시각만 적어도 괜찮아요."
+      placeholder: |
+        1. 알림을 등록했어요.
+        2. 다른 탭으로 이동한 뒤 돌아왔어요.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "기대했던 동작"
+      placeholder: "예) 조건을 충족할 때 알림이 한 번만 와야 해요."
+  - type: textarea
+    id: context
+    attributes:
+      label: "환경과 참고 자료"
+      description: "브라우저, OS, 실행 환경, 오류 메시지 등 원인을 찾는 데 도움이 되는 내용을 적어 주세요."
