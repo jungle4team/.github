@@ -4,6 +4,17 @@ body:
   - type: markdown
     attributes:
       value: "로그나 캡처에서 앱키, 토큰, 계좌번호 등 민감한 정보는 가려 주세요. 실제 주문을 다시 넣어 볼 필요는 없어요."
+  - type: dropdown
+    id: repositories
+    attributes:
+      label: "관련 레포"
+      description: "변경하거나 함께 확인할 레포를 모두 골라 주세요."
+      multiple: true
+      options:
+        - Backend
+        - Frontend
+        - AI
+        - Infra
   - type: textarea
     id: actual
     attributes:
@@ -26,8 +37,17 @@ body:
     attributes:
       label: "기대했던 동작"
       placeholder: "예) 조건을 충족할 때 알림이 한 번만 와야 해요."
+  - type: dropdown
+    id: account_mode
+    attributes:
+      label: "문제가 발생한 계좌 환경"
+      options:
+        - 모의투자
+        - 실계좌
+        - 계좌와 무관
+        - 모름
   - type: textarea
     id: context
     attributes:
-      label: "환경과 참고 자료"
-      description: "브라우저, OS, 실행 환경, 오류 메시지 등 원인을 찾는 데 도움이 되는 내용을 적어 주세요."
+      label: "실행 환경과 참고 자료"
+      description: "로컬·배포 여부와 브라우저, 오류 메시지를 적어 주세요. 시세 문제라면 마지막 수신 시각도 도움이 돼요."
